@@ -1,0 +1,21 @@
+AfterGlow Ultra / AfterGlow Mini - free emulators of the Novation UltraNova and MiniNova synthesizers.
+
+Copyright (C) 2026 Justin Imhoff.
+Licence: GNU Affero General Public License, version 3 (licenses/AGPL-3.0.txt).
+The source code is offered at https://afterglownova.com.
+
+Not included: any file of Novation's. On first start the app downloads Novation's own public files from Novation's
+servers (or takes copies you already have), checks each one, and builds the operating system and factory patch files
+on your PC. The waves and wavetables are AfterGlow's own. Novation, UltraNova and MiniNova are trademarks of their
+owners; AfterGlow is not made or endorsed by Novation.
+
+Third-party code inside (licence texts in the licenses folder):
+- JUCE (AGPLv3)                                    JUCE.LICENSE.md, AGPL-3.0.txt
+- dsp56300 DSP emulator (GPLv3)                    dsp56300.LICENSE.md
+- asmjit (zlib)                                    asmjit.LICENSE.md
+- Superluminal PerformanceAPI headers (BSD)        Superluminal-PerformanceAPI-BSD.txt
+- MAME h8 CPU code (BSD-3-Clause)                  MAME-h8.BSD-3-Clause.txt
+- Steinberg VST3 SDK, ASIO SDK (used under GPLv3)  VST3_SDK.LICENSE.txt, ASIO_SDK.LICENSE.txt
+- zlib, libpng, libjpeg, HarfBuzz, SheenBidi        zlib / libpng / libjpeg / HarfBuzz / SheenBidi files
+- innoextract (zlib), unpacks Novation's installers without running them, with its own parts:
+  innoextract-*.txt (Boost, liblzma, libstdc++)
